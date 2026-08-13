@@ -7,9 +7,8 @@ description: Enforces planning-first workflow with specification files for featu
 
 ## Planning Phase (MANDATORY FIRST STEP)
 
-1. **Always create ONE specification file**: `tickets/ticket-number-feature-name.md`
-   - Check `tickets/` folder for naming reference
-   - Ask for ticket number if not provided
+1. **Always create ONE specification file**: `tickets/feature-name.md`
+   - Check `tickets/` folder for naming reference (if folder exists)
    - This is the ONLY file you create/modify when gathering requirements
    - Do NOT create, edit, or suggest other files unless explicitly asked
 
