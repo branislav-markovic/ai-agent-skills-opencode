@@ -2,13 +2,6 @@
 
 A curated collection of practical skills for OpenCode AI agents that enforce best development practices, improve code quality, and maintain project consistency.
 
-✅ Planning before coding
-✅ Simplicity over complexity 
-✅ Consultation when unsure
-✅ No over-engineering
-✅ Following existing patterns
-
-
  🎯 Purpose
  
 These skills help AI agents:
