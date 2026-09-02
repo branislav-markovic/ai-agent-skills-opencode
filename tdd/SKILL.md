@@ -18,10 +18,8 @@ For each requirement:
 
 - Test results and externally visible effects, not the internal way they are implemented
 - Do not write the whole test suite or feature upfront
-- A failure caused by a deliberately missing production module, type, or function is a valid red
 - Fix malformed test syntax, incorrect mocks, and broken fixtures before changing production code
 - A passing test with no meaningful assertion is a false green
-- Use specific tests to drive general production code; do not hardcode production code to test values
 - Keep previous tests as regression protection
 - While building, run the single test or test file currently being changed so feedback stays fast
 - Periodically step back and check that responsibilities and dependencies remain in the right architectural boundaries
